@@ -1,0 +1,85 @@
+:root {
+    --orange: hsl(31, 77%, 52%);
+    --dark-cyan: hsl(184, 100%, 22%);
+    --very-dark-cyan: hsl(179, 100%, 13%);
+    --light-white: hsla(0, 0%, 100%, 0.75);
+    --light-gray: hsl(0, 0%, 95%);
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 15px;
+    background: var(--light-gray);
+}
+.container{
+    max-width: 900px;
+    margin: auto;
+    padding: 0 2rem;
+}
+#cars-type .row{
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    align-items: center;
+    justify-content: center;
+}
+#cars-type .row .col:first-child{
+    background-color: var(--orange);
+}
+#cars-type .row .col:nth-child(2){
+    background-color: var(--dark-cyan);
+}
+#cars-type .row .col:last-child{
+    background-color: var(--very-dark-cyan);
+}
+/*btnnn*/
+#cars-type .row .col:first-child .btn{
+    color: var(--orange);
+}
+#cars-type .row .col:nth-child(2) .btn{
+    color: var(--dark-cyan);
+}
+#cars-type .row .col:last-child .btn{
+    color: var(--very-dark-cyan);
+}
+#cars-type .row .col{
+    padding: 45px;
+}
+#cars-type .row .col h2{
+    font-size: 30px;
+    margin: 30px 0px;
+    color: var(--light-gray);
+}
+#cars-type .row .col p{
+    margin-bottom: 6rem;
+    line-height: 1.6;
+    color: var(--light-white);
+}
+#cars-type .row .col .btn{
+    text-decoration: none;
+    background-color: var(--light-gray);
+    border-radius:20px;
+    padding: 12px 25px ;
+    border: 1px solid var(--light-white);
+}
+#cars-type .row .col .btn:hover{
+    background-color: transparent;
+    color: #fff;
+}
+/*responsive*/
+@media (max-width:800px) {
+    .container{
+        padding: 5rem 2rem;
+    }
+    #cars-type .row{
+   grid-template-columns: repeat(1,1fr);
+    }
+
+    
+}
